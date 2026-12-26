@@ -1,1 +1,32 @@
 /* TEAM */
+.team {}
+.team-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.team-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+.team-img {
+    flex-shrink: 0;
+}
+.team-img img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+}
+.team-info {}
+.team-info h3 {}
+.team-role {}
+.team-desc {}
+.team-social {}
+.team-social li {}
+.team-social li a {}
+
+.team-card:hover {}
+.team-social a:hover {}
