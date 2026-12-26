@@ -1,0 +1,166 @@
+/* 글꼴 */
+@font-face {
+  font-family: "Open Sans";
+  src: url("../fonts/open-sans.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("../fonts/open-sans-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jost";
+  src: url("../fonts/jost.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/poppins-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/poppins-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 색과 글꼴 이름 */
+:root {
+  --color-text: #444444;
+  --color-title: #37517e;
+  --color-accent: #47b2e4;
+  --color-light: #f5f6f8;
+  --color-white: #ffffff;
+
+  --font-body: "Open Sans", sans-serif;
+  --font-title: "Jost", sans-serif;
+  --font-nav: "Poppins", sans-serif;
+}
+
+/* 기본 글자 */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-title);
+  font-family: var(--font-title);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* 모든 섹션 */
+section {
+  padding: 60px 0;
+  overflow: clip;
+  scroll-margin-top: 88px;
+}
+
+/* 가운데 정렬 상자 */
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+/* 섹션 제목 */
+.section-title {
+  padding-bottom: 60px;
+  text-align: center;
+}
+
+.section-title h2 {
+  position: relative;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  font-size: 32px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.section-title h2::before,
+.section-title h2::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  left: 0;
+  margin: auto;
+}
+
+.section-title h2::before {
+  bottom: 1px;
+  width: 160px;
+  height: 1px;
+  background-color: rgba(68, 68, 68, 0.4);
+}
+
+.section-title h2::after {
+  bottom: 0;
+  width: 60px;
+  height: 3px;
+  background-color: var(--color-accent);
+}
+
+/* 반응형 */
+@media (max-width: 1399px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@media (max-width: 1199px) {
+  section {
+    scroll-margin-top: 66px;
+  }
+
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (max-width: 991px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (max-width: 575px) {
+  .container {
+    max-width: 100%;
+  }
+}
