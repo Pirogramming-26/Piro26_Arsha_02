@@ -95,3 +95,17 @@
     font-size: 13px;
   }
 }
+
+.home-image img {
+  animation: home-up-down 2s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes home-up-down {
+  0% {
+    transform: translateY(10px);
+  }
+
+  100% {
+    transform: translateY(-10px);
+  }
+}
