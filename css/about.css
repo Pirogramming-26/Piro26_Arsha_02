@@ -45,3 +45,9 @@
   width: 18px;
   height: 18px;
 }
+
+@media (max-width: 991px) {
+  .about-inner {
+    grid-template-columns: 1fr;
+  }
+}
