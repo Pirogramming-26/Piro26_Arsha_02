@@ -83,3 +83,8 @@
     padding: 10px 20px;
     color: var(--color-title);
 }
+
+.header-dropdown .header-dropdown ul {
+    top: 0;
+    left: -100%;
+}
