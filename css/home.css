@@ -68,3 +68,30 @@
   width: 32px;
   height: 32px;
 }
+
+@media (max-width: 991px) {
+  .home-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .home-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-text h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .home-text p {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .home-start,
+  .home-video {
+    font-size: 13px;
+  }
+}
