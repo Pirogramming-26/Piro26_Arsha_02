@@ -1,1 +1,67 @@
 /* ABOUT */
+.about-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.about-inner p {
+  margin-bottom: 16px;
+}
+
+.about-list {
+  margin-bottom: 16px;
+}
+
+.about-list li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 35px;
+  padding-bottom: 5px;
+}
+
+.about-list svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: var(--color-accent);
+}
+
+.about-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 28px;
+  border: 2px solid var(--color-accent);
+  border-radius: 5px;
+  color: var(--color-accent);
+  font-family: var(--font-title);
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.about-more svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 991px) {
+  .about-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about-more,
+.about-more svg {
+  transition: 0.3s;
+}
+
+.about-more:hover {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+.about-more:hover svg {
+  transform: translateX(5px);
+}
