@@ -66,3 +66,53 @@
 .clients-item img:hover {
   transform: scale(1.1);
 }
+
+.clients-track {
+  animation: clients-slide 44.8s ease infinite;
+}
+
+@keyframes clients-slide {
+  0%,
+  11.16% {
+    transform: translateX(0);
+  }
+
+  12.5%,
+  23.66% {
+    transform: translateX(calc(var(--clients-step) * -1));
+  }
+
+  25%,
+  36.16% {
+    transform: translateX(calc(var(--clients-step) * -2));
+  }
+
+  37.5%,
+  48.66% {
+    transform: translateX(calc(var(--clients-step) * -3));
+  }
+
+  50%,
+  61.16% {
+    transform: translateX(calc(var(--clients-step) * -4));
+  }
+
+  62.5%,
+  73.66% {
+    transform: translateX(calc(var(--clients-step) * -5));
+  }
+
+  75%,
+  86.16% {
+    transform: translateX(calc(var(--clients-step) * -6));
+  }
+
+  87.5%,
+  98.66% {
+    transform: translateX(calc(var(--clients-step) * -7));
+  }
+
+  100% {
+    transform: translateX(calc(var(--clients-step) * -8));
+  }
+}
