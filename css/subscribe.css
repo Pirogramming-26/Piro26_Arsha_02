@@ -52,3 +52,36 @@
 .subscribe-image {
   grid-column: 9 / span 4;
 }
+
+@media (max-width: 992px) {
+  .subscribe-inner {
+    padding: 60px 60px 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .subscribe-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .subscribe-text,
+  .subscribe-image {
+    grid-column: auto;
+  }
+
+  .subscribe-text {
+    margin-bottom: 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575px) {
+  .subscribe-inner {
+    padding: 25px 15px 0;
+    border-radius: 0;
+  }
+
+  .subscribe-form button {
+    padding: 0 15px;
+  }
+}
