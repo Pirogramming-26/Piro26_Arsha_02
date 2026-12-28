@@ -1,1 +1,30 @@
 /* FAQ */
+#faq {
+    background: var(--color-light);
+}
+.faq-list {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+.faq-question {
+    display: block;
+}
+.faq-item {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: var(--color-title);
+    font-family: var(--font-title);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.faq-check, .faq-answer {
+    display: none;
+}
+.faq-check:checked ~ .faq-answer {
+    display: block;
+    padding-top: 10px;
+}
+.faq-check:checked ~ .faq-question {
+    color: var(--color-accent);
+}
