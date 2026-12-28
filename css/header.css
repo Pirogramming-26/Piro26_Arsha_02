@@ -7,6 +7,17 @@
     width: 100%;
     padding: 15px 0;
     background: var(--color-title);
+    animation: header-scroll linear both;
+    animation-timeline: scroll();
+    animation-range: 0 100px;
+}
+@keyframes header-scroll {
+    from {
+        background: var(--color-title);
+    }
+    to {
+        background: rgba(40,58,90,0.9);
+    }   
 }
 
 #header .container {
