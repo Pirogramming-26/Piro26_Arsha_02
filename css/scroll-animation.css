@@ -44,3 +44,23 @@
     animation-range: entry 0px entry 250px;
   }
 }
+
+@supports (animation-timeline: view()) {
+  .clients .container,
+  .why-us-image,
+  .call-to-action-inner {
+    animation: reveal-zoom-in ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0px entry 250px;
+  }
+
+  .clients .container {
+    animation-range: entry 0px entry 60px;
+  }
+
+  .subscribe-image {
+    animation: reveal-zoom-out ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0px entry 250px;
+  }
+}
