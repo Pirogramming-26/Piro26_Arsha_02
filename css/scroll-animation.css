@@ -27,3 +27,20 @@
 .home-image {
   animation-delay: 0.2s;
 }
+
+@supports (animation-timeline: view()) {
+  .about .section-title,
+  .about-left,
+  .about-right,
+  .why-us-text,
+  .skills-inner,
+  .services .section-title,
+  .services-card,
+  .work-process .section-title,
+  .work-process-card,
+  .subscribe-inner {
+    animation: reveal-fade-up ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0px entry 250px;
+  }
+}
