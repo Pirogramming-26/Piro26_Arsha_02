@@ -1,0 +1,20 @@
+@keyframes reveal-fade-up {
+  0% {
+    opacity: 0;
+    translate: 0 100px;
+  }
+}
+
+@keyframes reveal-zoom-in {
+  0% {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+@keyframes reveal-zoom-out {
+  0% {
+    opacity: 0;
+    scale: 1.2;
+  }
+}
