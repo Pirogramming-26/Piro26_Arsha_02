@@ -85,3 +85,16 @@
     padding: 0 15px;
   }
 }
+
+.subscribe-form input:focus {
+  outline: none;
+}
+
+.subscribe-form button {
+  transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+  border-color: #40a0cd;
+  background-color: #40a0cd;
+}
