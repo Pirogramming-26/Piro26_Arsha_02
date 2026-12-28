@@ -1,0 +1,66 @@
+@keyframes reveal-fade-up {
+  0% {
+    opacity: 0;
+    translate: 0 100px;
+  }
+}
+
+@keyframes reveal-zoom-in {
+  0% {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+@keyframes reveal-zoom-out {
+  0% {
+    opacity: 0;
+    scale: 1.2;
+  }
+}
+
+.home-text,
+.home-image {
+  animation: reveal-zoom-out 0.6s ease-in-out both;
+}
+
+.home-image {
+  animation-delay: 0.2s;
+}
+
+@supports (animation-timeline: view()) {
+  .about .section-title,
+  .about-left,
+  .about-right,
+  .why-us-text,
+  .skills-inner,
+  .services .section-title,
+  .services-card,
+  .work-process .section-title,
+  .work-process-card,
+  .subscribe-inner {
+    animation: reveal-fade-up ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0px entry 250px;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  .clients .container,
+  .why-us-image,
+  .call-to-action-inner {
+    animation: reveal-zoom-in ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0px entry 250px;
+  }
+
+  .clients .container {
+    animation-range: entry 0px entry 60px;
+  }
+
+  .subscribe-image {
+    animation: reveal-zoom-out ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0px entry 250px;
+  }
+}
