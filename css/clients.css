@@ -58,3 +58,11 @@
     --clients-gap: 40px;
   }
 }
+
+.clients-item img {
+  transition: 0.3s;
+}
+
+.clients-item img:hover {
+  transform: scale(1.1);
+}
