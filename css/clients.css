@@ -1,1 +1,33 @@
 /* CLIENTS */
+.clients {
+  --clients-count: 6;
+  --clients-gap: 120px;
+  --clients-step: calc((100% + var(--clients-gap)) / var(--clients-count));
+
+  padding: 12px 0;
+  background-color: var(--color-light);
+}
+
+.clients-window {
+  padding: 10px 0;
+  overflow: hidden;
+}
+
+.clients-track {
+  display: flex;
+  align-items: center;
+  gap: var(--clients-gap);
+}
+
+.clients-item {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  width: calc(var(--clients-step) - var(--clients-gap));
+  min-height: 24px;
+}
+
+.clients-item img {
+  width: 100%;
+  padding: 0 10px;
+}
