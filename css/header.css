@@ -99,3 +99,38 @@
     border-bottom: 1.5px solid;
     transform: rotate(45deg);
 }
+
+.header-check ,.header-open {
+    display: none;
+}
+@media(max-width:1199px) {
+    .header-menu {
+        display: none;
+    }
+
+    .header-open {
+        display: block;
+        margin-left: 20px;
+        color: var(--color-white);
+        font-size: 28px;
+        cursor: pointer;
+    }
+    .header-check:checked ~ .header-menu {
+        display: block;
+        position: fixed;
+        top: 80px;
+        left: 20px;
+        right: 20px;
+        padding: 10px 0;
+        border-radius: 6px;
+        background: var(--color-white);
+    }
+
+    .header-menu >ul {
+        display: block;
+    }
+    .header-menu a {
+        padding: 10px 20px;
+        color: var(--color-title);
+    }
+}
