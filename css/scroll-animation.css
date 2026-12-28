@@ -18,3 +18,12 @@
     scale: 1.2;
   }
 }
+
+.home-text,
+.home-image {
+  animation: reveal-zoom-out 0.6s ease-in-out both;
+}
+
+.home-image {
+  animation-delay: 0.2s;
+}
