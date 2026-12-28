@@ -75,3 +75,24 @@
   height: 16px;
   color: var(--color-text);
 }
+
+@media (max-width: 1199px) {
+  .why-us-text {
+    padding: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .why-us-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .why-us-text,
+  .why-us-image {
+    grid-column: auto;
+  }
+
+  .why-us-image {
+    order: -1;
+  }
+}
