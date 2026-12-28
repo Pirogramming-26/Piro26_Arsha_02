@@ -124,6 +124,9 @@
         padding: 10px 0;
         border-radius: 6px;
         background: var(--color-white);
+        max-height: calc(100vh - 100px);
+        overflow-y: auto;
+        box-shadow: 0 0 0 100vmax rgba(0,0,0,0.6);
     }
 
     .header-menu >ul {
@@ -132,5 +135,13 @@
     .header-menu a {
         padding: 10px 20px;
         color: var(--color-title);
+    }
+    .header-dropdown ul, .header-dropdown .header-dropdown ul {
+        display: none;
+        position: static;
+        margin: 10px 20px;
+    }
+    .header-dropdown:hover > ul {
+        display: block;
     }
 }
