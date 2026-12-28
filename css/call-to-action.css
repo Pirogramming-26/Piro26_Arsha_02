@@ -64,3 +64,18 @@
   font-weight: 500;
   letter-spacing: 1px;
 }
+
+@media (max-width: 1199px) {
+  .call-to-action-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .call-to-action-text,
+  .call-to-action-button {
+    grid-column: auto;
+  }
+
+  .call-to-action-text {
+    text-align: center;
+  }
+}
