@@ -1,1 +1,54 @@
 /* SUBSCRIBE */
+.subscribe-inner {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: 80px 80px 0;
+  border-radius: 15px;
+  background-color: rgba(68, 68, 68, 0.04);
+}
+
+.subscribe-text {
+  grid-column: span 6;
+}
+
+.subscribe-text h2 {
+  margin-bottom: 16px;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.subscribe-text p {
+  margin-bottom: 32px;
+  font-size: 17.6px;
+}
+
+.subscribe-form {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  min-width: 0;
+  height: 50px;
+  padding: 0 12px 0 20px;
+  border: 1px solid var(--color-accent);
+  border-radius: 25px 0 0 25px;
+  background-color: var(--color-white);
+}
+
+.subscribe-form button {
+  height: 50px;
+  padding: 0 30px;
+  border: 1px solid var(--color-accent);
+  border-radius: 0 25px 25px 0;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+.subscribe-image {
+  grid-column: 9 / span 4;
+}
