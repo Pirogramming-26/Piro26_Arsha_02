@@ -31,3 +31,30 @@
   width: 100%;
   padding: 0 10px;
 }
+
+@media (max-width: 1199px) {
+  .clients {
+    --clients-count: 5;
+  }
+}
+
+@media (max-width: 991px) {
+  .clients {
+    --clients-count: 4;
+    --clients-gap: 80px;
+  }
+}
+
+@media (max-width: 639px) {
+  .clients {
+    --clients-count: 3;
+    --clients-gap: 60px;
+  }
+}
+
+@media (max-width: 479px) {
+  .clients {
+    --clients-count: 2;
+    --clients-gap: 40px;
+  }
+}
