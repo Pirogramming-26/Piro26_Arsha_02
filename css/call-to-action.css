@@ -88,3 +88,11 @@
   border-color: var(--color-accent);
   background-color: var(--color-accent);
 }
+
+.call-to-action {
+  clip-path: inset(0);
+}
+
+.call-to-action-image {
+  position: fixed;
+}
