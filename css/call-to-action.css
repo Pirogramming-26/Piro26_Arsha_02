@@ -1,0 +1,98 @@
+/* CALL TO ACTION */
+.call-to-action {
+  position: relative;
+  padding: 120px 0;
+}
+
+.call-to-action-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.call-to-action::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  background-color: rgba(55, 81, 126, 0.65);
+}
+
+.call-to-action-inner {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: 24px;
+  color: var(--color-white);
+}
+
+.call-to-action-text {
+  grid-column: span 9;
+}
+
+.call-to-action-text h2 {
+  margin-bottom: 8px;
+  color: var(--color-white);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.call-to-action-text p {
+  margin-bottom: 16px;
+}
+
+.call-to-action-button {
+  grid-column: span 3;
+  text-align: center;
+}
+
+.call-to-action-button a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 40px;
+  border: 2px solid var(--color-white);
+  border-radius: 50px;
+  font-family: var(--font-title);
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 1199px) {
+  .call-to-action-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .call-to-action-text,
+  .call-to-action-button {
+    grid-column: auto;
+  }
+
+  .call-to-action-text {
+    text-align: center;
+  }
+}
+
+.call-to-action-button a {
+  transition: 0.5s;
+}
+
+.call-to-action-button a:hover {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+}
+
+.call-to-action {
+  clip-path: inset(0);
+}
+
+.call-to-action-image {
+  position: fixed;
+}

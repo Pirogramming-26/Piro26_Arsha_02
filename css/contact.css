@@ -1,0 +1,94 @@
+/* CONTACT */
+.contact-content {
+    display: flex;
+    gap: 24px;
+}
+.contact-info {
+    flex: 5;
+}
+.contact-form {
+    flex: 7;
+}
+.contact-row {
+    display: flex;
+    gap: 24px;
+}
+.contact-row .contact-field {
+    flex: 1;
+}
+.contact-item {
+    display: flex;
+    margin-bottom: 40px;
+}
+.contact-map {
+    width: 100%;
+    height: 270px;
+    border: 0;
+}
+.contact-info, .contact-form {
+    padding: 30px;
+    border-top: 3px solid var(--color-accent);
+    border-bottom: 3px solid var(--color-accent);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+}
+.contact-icon {
+    width: 44px;
+    height: 44px;
+    margin-right: 15px;
+    border-radius: 50%;
+    background: rgba(71,178,228,0.1);
+    color: var(--color-accent);
+    font-size: 20px;
+    line-height: 44px;
+    text-align: center;
+    flex-shrink: 0;
+}
+.contact-field {
+    margin-bottom: 24px;
+}
+.contact-field label {
+    display: block;
+    padding-bottom: 8px;
+}
+.contact-field input, .contact-field textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #dddddd;
+    font-size: 14px;
+}
+.contact-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 30px;
+    border-radius: 50px;
+    background: var(--color-accent);
+    color: var(--color-white);
+}
+.contact-icon, .contact-btn, .contact-field input, .contact-field textarea {
+    transition: 0.3s;
+}
+.contact-item:hover .contact-icon {
+    background: var(--color-accent);
+    color: var(--color-white);
+}
+.contact-btn:hover {
+    opacity: 0.85;
+}
+.contact-field input:focus, .contact-field textarea:focus {
+    outline: none;
+    border-color: var(--color-accent);
+}
+@media (max-width: 991px) {
+    .contact-content {
+        flex-direction: column;
+    }
+}
+@media (max-width: 575px) {
+    .contact-info, .contact-form {
+        padding: 20px;
+    }
+    .contact-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

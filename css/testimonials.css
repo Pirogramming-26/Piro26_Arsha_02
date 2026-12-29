@@ -1,0 +1,106 @@
+/* TESTIMONIALS */
+
+.testimonials-slider {overflow: hidden;}
+.testimonials-track {
+    display: flex;
+    animation: testimonials-slide 25s infinite;
+}
+
+.testimonials-slide {
+    flex: 0 0 100%;
+    padding: 0 10px;
+    text-align: center;
+}
+
+.testimonials-slide img {
+    width: 112px;
+    height: 112px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.testimonials-slide h3 {
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.testimonials-role {
+    color: rgba(68, 68, 68, 0.6);
+    font-family: var(--font-title);
+    font-size: 14px;
+    line-height: 1.5;
+}
+.testimonials-stars {
+    margin: 12px 0;
+    color: #ffc107;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.testimonials-quote {
+    width: 80%;
+    margin: 0 auto 15px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.testimonials-quote::before, .testimonials-quote::after {
+    color: rgba(71, 178, 228, 0.5);
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-style: normal;
+    line-height: 0;
+    vertical-align: -20px;
+}
+
+.testimonials-quote::before {
+    content: "\201C";
+    margin-right: 8px;
+}
+
+.testimonials-quote::after {
+    content: "\201D";
+    margin-left: 8px;
+}
+.testimonials-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+.testimonials-dots button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #dddddd;
+    cursor: pointer;
+    animation: testimonials-dot 25s infinite;
+}
+
+.testimonials-dots button:nth-child(2) { animation-delay: 5s; }
+.testimonials-dots button:nth-child(3) { animation-delay: 10s; }
+.testimonials-dots button:nth-child(4) { animation-delay: 15s; }
+.testimonials-dots button:nth-child(5) { animation-delay: 20s; }
+@keyframes testimonials-slide {
+    0%, 18%  { transform: translateX(0); }
+    20%, 38% { transform: translateX(-100%); }
+    40%, 58% { transform: translateX(-200%); }
+    60%, 78% { transform: translateX(-300%); }
+    80%, 98% { transform: translateX(-400%); }
+    100%     { transform: translateX(-500%); }
+}
+
+@keyframes testimonials-dot {
+    0%, 18%  { background-color: var(--color-accent); }
+    20%, 98% { background-color: #dddddd; }
+    100%     { background-color: var(--color-accent); }
+}
+
+
+@media (max-width: 1199px) {
+    .testimonials-quote {
+        width: 100%;
+    }
+}
